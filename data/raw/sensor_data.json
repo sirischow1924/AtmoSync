@@ -1,0 +1,242 @@
+[
+    {
+        "timestamp": "2026-12-09T11:27:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 5.34,
+        "humidity_pct": 76.65,
+        "vibration_g": 1.34
+    },
+    {
+        "timestamp": "2026-12-09T11:28:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 5.1,
+        "humidity_pct": 82.28,
+        "vibration_g": 0.94
+    },
+    {
+        "timestamp": "2026-12-09T11:29:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 13.46,
+        "humidity_pct": 91.83,
+        "vibration_g": 0.89
+    },
+    {
+        "timestamp": "2026-12-09T11:30:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 6.9,
+        "humidity_pct": 93.22,
+        "vibration_g": 1.09
+    },
+    {
+        "timestamp": "2026-12-09T11:31:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 11.21,
+        "humidity_pct": 78.43,
+        "vibration_g": 1.75
+    },
+    {
+        "timestamp": "2026-12-09T11:32:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 6.5,
+        "humidity_pct": 78.81,
+        "vibration_g": 0.69
+    },
+    {
+        "timestamp": "2026-12-09T11:33:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 11.28,
+        "humidity_pct": 67.87,
+        "vibration_g": 1.22
+    },
+    {
+        "timestamp": "2026-12-09T11:34:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 13.48,
+        "humidity_pct": 65.93,
+        "vibration_g": 0.3
+    },
+    {
+        "timestamp": "2026-12-09T11:35:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 10.44,
+        "humidity_pct": 68.72,
+        "vibration_g": 0.57
+    },
+    {
+        "timestamp": "2026-12-09T11:36:02.001616",
+        "container_id": "CONT001",
+        "product": "Avocado",
+        "temperature_c": 10.22,
+        "humidity_pct": 87.15,
+        "vibration_g": 0.58
+    },
+    {
+        "timestamp": "2026-12-09T11:27:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 7.79,
+        "humidity_pct": 64.06,
+        "vibration_g": 0.44
+    },
+    {
+        "timestamp": "2026-12-09T11:28:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 7.95,
+        "humidity_pct": 77.74,
+        "vibration_g": 0.82
+    },
+    {
+        "timestamp": "2026-12-09T11:29:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 7.92,
+        "humidity_pct": 81.92,
+        "vibration_g": 0.63
+    },
+    {
+        "timestamp": "2026-12-09T11:30:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 6.47,
+        "humidity_pct": 66.95,
+        "vibration_g": 1.51
+    },
+    {
+        "timestamp": "2026-12-09T11:31:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 4.62,
+        "humidity_pct": 79.47,
+        "vibration_g": 0.35
+    },
+    {
+        "timestamp": "2026-12-09T11:32:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 10.47,
+        "humidity_pct": 91.57,
+        "vibration_g": 0.45
+    },
+    {
+        "timestamp": "2026-12-09T11:33:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 9.97,
+        "humidity_pct": 90.13,
+        "vibration_g": 0.59
+    },
+    {
+        "timestamp": "2026-12-09T11:34:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 10.21,
+        "humidity_pct": 85.89,
+        "vibration_g": 1.89
+    },
+    {
+        "timestamp": "2026-12-09T11:35:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 8.63,
+        "humidity_pct": 93.85,
+        "vibration_g": 0.88
+    },
+    {
+        "timestamp": "2026-12-09T11:36:02.001616",
+        "container_id": "CONT002",
+        "product": "Avocado",
+        "temperature_c": 6.88,
+        "humidity_pct": 88.21,
+        "vibration_g": 0.86
+    },
+    {
+        "timestamp": "2026-12-09T11:27:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 9.13,
+        "humidity_pct": 80.53,
+        "vibration_g": 0.53
+    },
+    {
+        "timestamp": "2026-12-09T11:28:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 4.79,
+        "humidity_pct": 66.43,
+        "vibration_g": 0.83
+    },
+    {
+        "timestamp": "2026-12-09T11:29:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 5.87,
+        "humidity_pct": 65.44,
+        "vibration_g": 0.49
+    },
+    {
+        "timestamp": "2026-12-09T11:30:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 10.35,
+        "humidity_pct": 84.42,
+        "vibration_g": 1.99
+    },
+    {
+        "timestamp": "2026-12-09T11:31:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 7.01,
+        "humidity_pct": 79.65,
+        "vibration_g": 0.12
+    },
+    {
+        "timestamp": "2026-12-09T11:32:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 12.26,
+        "humidity_pct": 71.88,
+        "vibration_g": 0.51
+    },
+    {
+        "timestamp": "2026-12-09T11:33:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 10.97,
+        "humidity_pct": 90.02,
+        "vibration_g": 1.54
+    },
+    {
+        "timestamp": "2026-12-09T11:34:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 6.84,
+        "humidity_pct": 89.58,
+        "vibration_g": 0.81
+    },
+    {
+        "timestamp": "2026-12-09T11:35:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 13.35,
+        "humidity_pct": 78.14,
+        "vibration_g": 0.88
+    },
+    {
+        "timestamp": "2026-12-09T11:36:02.001616",
+        "container_id": "CONT003",
+        "product": "Avocado",
+        "temperature_c": 5.61,
+        "humidity_pct": 73.38,
+        "vibration_g": 1.83
+    }
+]
